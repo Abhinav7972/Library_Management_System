@@ -1,0 +1,203 @@
+body
+{
+    background-image: url('https://t3.ftcdn.net/jpg/10/63/70/20/360_F_1063702054_E2Mncgo4RVxtOIcjHyMBaM98kEzXI0p9.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+}
+
+
+
+
+
+.navbar
+{
+    background-color: rgba(37, 35, 35, 0.692);
+    padding: 1px;
+}
+
+
+.navbar 
+{
+    text-align: center;
+}
+
+.navbar li
+{
+    margin-left: 5%;
+}
+
+.navbar ul li
+{
+ list-style: none;
+ display: inline;
+}
+
+
+
+.navbar a
+{
+color: white;
+text-decoration: none;
+}
+
+
+
+
+#heading
+{
+    text-align: center;
+    background-color:  rgba(56, 54, 56, 0.459);
+}
+
+
+#stock-container
+{
+    margin-left: 100px;
+}
+
+
+.cont
+{
+    display: inline-block;
+    margin: 50px;
+    border: 2px solid;
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 3px 1px 1px rgba(75, 230, 83, 0.801);
+    border-radius: 20px;
+}
+
+#cont-head
+{
+    color: rgb(68, 67, 67) !important;
+    font-weight: 900;
+}
+
+#cont-author
+{
+    color: black !important;
+}
+
+#cont-stock
+{
+    color: green !important;
+}
+
+
+
+#stock-table
+{
+    margin-left: 350px;
+}
+
+
+
+
+
+.tables table
+{
+    border: 2px solid  rgba(122, 121, 121, 0.658);
+    box-shadow: 1px 1px 20px black;
+    border-collapse: collapse;
+    color: black;
+}
+
+.tables td 
+{
+    background-color: rgb(66, 65, 65);
+    border: 1px solid rgb(138, 135, 135);
+    color: white;
+    padding: 10px;
+    width: 100px;
+}
+
+.tables th 
+{
+    background-color: blueviolet;
+    color: white;
+}
+
+.table-title
+{
+    width: 200px;
+    border: none !important;
+    padding: 10px;
+}
+
+
+#book-form
+{
+    margin-left: 300px;
+}
+
+.details
+{
+display: inline-block;
+width: 350px;
+margin: 20px;
+border: 1px solid green;
+background-color: white;
+color: black;
+padding: 10px;
+text-align: center;
+line-height: 30px;
+border-radius: 20px;
+box-shadow: 2px 1px  1px green;
+}
+
+.details input,textarea
+{
+    width: 300px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid rgba(77, 76, 76, 0.61);
+    box-shadow: 1px 1px 1px black;
+}
+
+.details button
+{
+    background-color: rgb(19, 74, 240);
+    color: white;
+    padding: 10px;
+    width: 150px;
+    border-radius: 10px;
+}
+
+#Contact-details 
+{
+  margin-left: 80px;
+}
+
+#Contact-details p
+{
+    background-color: gray;
+    padding: 10px;
+    width: 1200px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+#Contact-details a
+{
+text-decoration: none;
+color: white;
+}
+
+#Home-button button
+{
+ background-color: rgb(19, 74, 240);
+    color: white;
+    padding: 10px;
+    width: 300px;
+    border-radius: 10px;
+    margin-left: 550px;
+}
+
+#home-button,a
+{
+    text-decoration: none;
+    color: white;
+}
